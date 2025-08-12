@@ -7,10 +7,12 @@ const Wishlist = () => {
   const wishlist = useSelector((state:RootState)=> state.laylo.data)
   
   return (
+    <>
+    <BreadCrumbs/>
     <div className="pl-21">
-      <BreadCrumbs/>
       <ProductView data={wishlist} title="Wishlist page"/>
     </div>
+    </>
   )
 }
 

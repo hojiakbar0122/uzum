@@ -6,7 +6,7 @@ const BreadCrumbs = () => {
   const segments = pathname.split("/").filter(Boolean) // bo‘sh bo‘laklarni olib tashlaymiz
 
   return (
-    <div className="bread-crumb flex items-center gap-2">
+    <div className="bread-crumb flex items-center gap-2 pl-21">
       <Link to="/" className="text-blue-600 hover:underline">Home</Link>
 
       {segments.map((segment, index) => {

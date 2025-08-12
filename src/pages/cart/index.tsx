@@ -14,7 +14,7 @@ const Cart = () => {
   const dispatch = useDispatch();
   const total = cart.reduce((sum, item) => sum + item.price * item.amount, 0);
   return (
-    <div className="pl-21">
+    <div className="">
       <BreadCrumbs />
      <div className="max-w-7xl mx-auto p-6 grid grid-cols-1 md:grid-cols-3 gap-8">
       
